@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+@theme {
+  --color-excel-green: #1D6F42;
+  --color-excel-light: #EBF5EE;
+  --color-excel-dark: #103F25;
+}
+
+/* هذا الكود هو اللي بيخلي الكروت تبرز لما تقف عليها */
+.card-hover {
+  transition: all 0.3s ease;
+  border: 1px solid #e2e8f0;
+}
+
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  border-color: #1D6F42;
+}
